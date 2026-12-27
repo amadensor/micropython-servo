@@ -1,4 +1,5 @@
 """Servo controller for MicroPython"""
+import machine
 class Servo:
 
     def __init__(self, llimit=500000, ulimit=2500000, pin_num=16, freq=50, deg_limit=180):
