@@ -16,5 +16,7 @@ def servo_mix(pulse_1,pulse_2, llimit=1000, ulimit=2000):
     if m>100:
         l=(l/m)*100
         r=(r/m)*100
+    l=(l+100)/2
+    r=(r+100)/2
     return l,r
 
